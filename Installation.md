@@ -5,7 +5,7 @@
 - SciPy 1.6.2. or higher
 
 ## Step-by-step Installation
-#### 1. Install Mamba
+#### Install Mamba
 - Mamba is a fast, flexible, and multi-platform package manager. It helps manage Python environments and dependencies.
 - Visit [Mamba Installation Guide](https://mamba.readthedocs.io/en/latest/mamba-installation.html) for detailed installation instructions.
 
