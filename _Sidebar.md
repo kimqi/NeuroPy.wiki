@@ -1,6 +1,6 @@
 # [Home](https://github.com/kimqi/NeuroPy/wiki)
 
 # [User Guide](https://github.com/kimqi/NeuroPy/wiki/User-Guide)
-[Installation](https://github.com/kimqi/NeuroPy/wiki/Installation)
+###[Installation](https://github.com/kimqi/NeuroPy/wiki/Installation)
 
 # [API Reference](https://github.com/kimqi/NeuroPy/wiki/API-Reference)
