@@ -1,6 +1,6 @@
 # Getting Started
 - What is NeuroPy
-- Installation
+- [Installation](https://github.com/kimqi/NeuroPy/wiki/Installation)
 - NeuroPy Quickstart
 - NeuroPy: Absolute Basics
 
