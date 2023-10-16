@@ -1,0 +1,1 @@
+The API reference contains a description of the functions in NeuroPy. 
