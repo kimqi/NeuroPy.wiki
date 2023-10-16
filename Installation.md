@@ -5,7 +5,7 @@
 - SciPy 1.6.2. or higher
 
 ## Step-by-step Installation
-#### Install Mamba
+#### 1. Install Mamba
 - Mamba is a fast, flexible, and multi-platform package manager. It helps manage Python environments and dependencies.
 - Visit [Mamba Installation Guide](https://mamba.readthedocs.io/en/latest/mamba-installation.html) for detailed installation instructions.
 
@@ -27,7 +27,7 @@ git clone [insert github link here]
 cd NeuroPy
 ```
 
-#### 5. Setting Up the Environment
+#### 5. Set up the Virtual Environment
 It's essential to set up a proper Python environment for your projects. This ensures that all the required dependencies and packages are correctly installed.
 Depending on your preference, choose either the stable version or the latest beta version:
 - For a stable environment, run:
@@ -39,6 +39,6 @@ mamba env create -f environment.yml
 mamba env create -f environment_beta.yml
 ```
 
-#### 6. Setting Up Python Path:
+#### 6. Set up Python Path
 -  This is to setup your Python environment so that it knows where to find the NeuroPy code.
 - Add the NeuroPy directory to your Python path. The exact method can vary based on your preferred Python interactive environment (e.g., Jupyter, IPython). Generally, this involves appending the path of your NeuroPy directory to the PYTHONPATH environment variable.
