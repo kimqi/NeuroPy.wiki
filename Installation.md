@@ -34,7 +34,7 @@ Depending on your preference, choose either the stable version or the latest bet
 ```
 mamba env create -f environment.yml
 ```
-For the most up-to-date beta version, run:
+- For the most up-to-date beta version, run:
 ```
 mamba env create -f environment_beta.yml
 ```
