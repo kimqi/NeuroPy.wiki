@@ -1,4 +1,4 @@
-NeuroPy is a package for analyzing electrophysiological data using Python. This package is primarily developed for hippocampal recordings, but can also be used for general electrophysiological data.
+**NeuroPy** is a package for analyzing electrophysiological data using Python. This package is primarily developed for hippocampal recordings, but can also be used for general electrophysiological data.
 
 ## Requirements
 - Python 3.9
