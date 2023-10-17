@@ -7,7 +7,7 @@
 ### Analyses
 ### [Core](https://github.com/kimqi/NeuroPy/wiki/core)
 - [animal.py](https://github.com/kimqi/NeuroPy/wiki/animal.py)
-- [ca_neurons.py](https://github.com/kimqi/NeuroPy/wiki/core#caneurons-ca_neuronspy)
+- [ca_neurons.py](https://github.com/kimqi/NeuroPy/wiki/ca_neurons.py)
 - datawriter.py
 - epoch.py
 - event.py
