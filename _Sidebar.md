@@ -5,5 +5,9 @@
 
 # [API Reference](https://github.com/kimqi/NeuroPy/wiki/API-Reference)
 ### [Core](https://github.com/kimqi/NeuroPy/wiki/core)
-- [animal.py](https://github.com/kimqi/NeuroPy/wiki/animal.py)
-- [ca_neurons.py](https://github.com/kimqi/NeuroPy/wiki/core#caneurons-ca_neuronspy)
+##### [animal.py](https://github.com/kimqi/NeuroPy/wiki/animal.py)
+##### [ca_neurons.py](https://github.com/kimqi/NeuroPy/wiki/core#caneurons-ca_neuronspy)
+- CANeurons
+- CaNeuronReg
+- PairwiseMap
+- MultiSessionMap
