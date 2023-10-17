@@ -17,34 +17,14 @@ Represents an experimental subject, storing attributes about the animal and asso
 - metadata (dict, optional): Any additional information or metadata.
 
 ## Methods
-## Methods
-**plot_rois(...) -> Tuple\[plt.Figure, plt.Axes, List\]:** 
-- Plots regions of interest (ROIs) based on several optional parameters including labels, axes, mask plotting, and highlighting.
+**to_dataframe() -> pd.DataFrame:**
+- Returns a DataFrame representation of the Animal instance.
+- The attributes of the Animal instance form the index of the DataFrame.
+- The values of the attributes are in a single column.
 
-**max_proj() -> Any:**
-- Returns the maximum projection for the session. It appears to grab this data from an external directory.
-
-**roi_com(neuron_inds=None) -> np.ndarray:** 
-- Returns the center-of-mass of all neuron ROIs.
-
-**min_proj(proj_type: str) -> Any:** 
-- Returns the appropriate minimum projection.
-
-**plot_proj(proj_type: str, ax=None, flip_yaxis=False):** 
-- Plots the specified type of projection.
-
-**plot_rois_with_min_proj(...):** 
-- Plots ROIs over the maximum projection alongside the minimum projection. This is primarily used for data quality control purposes.
-
-**plot_traces():** 
-- Placeholder method intended to plot traces. Implementation in this file does nothing.
-
-**plot_traces_and_ROIs():** 
-- Placeholder method intended to plot both traces and ROIs. Current implementation does nothing.
-
-**quick_merge(unit_ids: list, method="max") -> CaNeurons:** 
-- Quickly merges units post-hoc. The method allows for merging of multiple neuron units either based on the maximum value or other methods (although only "max" is implemented currently).
-
+**write_csv():**
+- Placeholder method intended for writing the data of the Animal instance to a CSV file.
+- Current implementation does nothing in this file.
 
 ## Usage Example
 ```
@@ -80,22 +60,31 @@ This class represents calcium imaging data, associated labels, raw traces, and o
 ## Methods
 **plot_rois(...) -> Tuple\[plt.Figure, plt.Axes, List\]:** 
 - Plots regions of interest (ROIs) based on several optional parameters including labels, axes, mask plotting, and highlighting.
+
 **max_proj() -> Any:**
 - Returns the maximum projection for the session. It appears to grab this data from an external directory.
+
 **roi_com(neuron_inds=None) -> np.ndarray:** 
 - Returns the center-of-mass of all neuron ROIs.
+
 **min_proj(proj_type: str) -> Any:** 
 - Returns the appropriate minimum projection.
+
 **plot_proj(proj_type: str, ax=None, flip_yaxis=False):** 
 - Plots the specified type of projection.
+
 **plot_rois_with_min_proj(...):** 
 - Plots ROIs over the maximum projection alongside the minimum projection. This is primarily used for data quality control purposes.
+
 **plot_traces():** 
 - Placeholder method intended to plot traces. Implementation in this file does nothing.
+
 **plot_traces_and_ROIs():** 
 - Placeholder method intended to plot both traces and ROIs. Current implementation does nothing.
+
 **quick_merge(unit_ids: list, method="max") -> CaNeurons:** 
 - Quickly merges units post-hoc. The method allows for merging of multiple neuron units either based on the maximum value or other methods (although only "max" is implemented currently).
+
 
 ## Usage Example
 ```
