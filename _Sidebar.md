@@ -4,6 +4,7 @@
 ### [Installation](https://github.com/kimqi/NeuroPy/wiki/Installation)
 
 # [API Reference](https://github.com/kimqi/NeuroPy/wiki/API-Reference)
+### Analyses
 ### [Core](https://github.com/kimqi/NeuroPy/wiki/core)
 - [animal.py](https://github.com/kimqi/NeuroPy/wiki/animal.py)
 - [ca_neurons.py](https://github.com/kimqi/NeuroPy/wiki/core#caneurons-ca_neuronspy)
@@ -15,3 +16,7 @@
 - probe.py
 - ratemap.py
 - signal.py
+### IO
+### Plotting
+### Utilities
+
