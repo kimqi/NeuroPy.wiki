@@ -1,8 +1,7 @@
-# Animal.py
-## "Animal" Class
+# Animal
 Represents an experimental subject, storing attributes about the animal and associated experiment.
 
-### Attributes
+## Attributes
 - name (str, optional): Name of the animal.
 - alias (str, optional): Alias or another identifier for the animal.
 - sex (str, optional): Gender of the animal.
@@ -17,7 +16,7 @@ Represents an experimental subject, storing attributes about the animal and asso
 - probe (str, optional): Probes used.
 - metadata (dict, optional): Any additional information or metadata.
 
-### Methods
+## Methods
 **to_dataframe() -> pd.DataFrame:**
 - Returns a DataFrame representation of the Animal instance.
 - The attributes of the Animal instance form the index of the DataFrame.
@@ -27,7 +26,7 @@ Represents an experimental subject, storing attributes about the animal and asso
 - Placeholder method intended for writing the data of the Animal instance to a CSV file.
 - Current implementation does nothing in this file.
 
-### Usage Example
+## Usage Example
 ```
 # Assuming the Animal class is available and other necessary imports are done
 
@@ -39,16 +38,15 @@ df = a.to_dataframe()
 print(df)
 ```
 
-### Notes
+## Notes
 - A commented-out static method from_dict exists in the provided code. If uncommented, you could create an Animal instance from a dictionary.
 - Some methods or functionality might require additional explanation or are placeholders (like write_csv), which would need further implementation to be functional.
 
 ---------------------------------------------------------------------------------------------------------
-# ca_neurons.py
-## CaNeurons
+# CaNeurons
 This class represents calcium imaging data, associated labels, raw traces, and other related properties. It extends from the DataWriter class, which seems to be imported from neuropy.core.datawriter.
 
-### Attributes
+## Attributes
 - S, C, A, YrA (np.ndarray): Calcium imaging data arrays.
 - trim (dict or None): Information for trimming data.
 - t (various types, optional): Time associated with the data.
@@ -59,7 +57,7 @@ This class represents calcium imaging data, associated labels, raw traces, and o
 - basedir (str or Path, optional): Base directory for the data.
 - posthocmerge (dict or None, optional): Information regarding post-hoc merging of data.
 
-### Methods
+## Methods
 **plot_rois(...) -> Tuple[plt.Figure, plt.Axes, List]: **
 - Plots regions of interest (ROIs) based on several optional parameters including labels, axes, mask plotting, and highlighting.
 **max_proj() -> Any: **
@@ -79,7 +77,7 @@ plot_traces_and_ROIs():
 quick_merge(unit_ids: list, method="max") -> CaNeurons: 
 - Quickly merges units post-hoc. The method allows for merging of multiple neuron units either based on the maximum value or other methods (although only "max" is implemented currently).
 
-### Usage Example
+## Usage Example
 ```
 # Assuming the CaNeurons class and necessary imports are available
 
@@ -90,5 +88,7 @@ data = CaNeurons(S=np.array([...]), C=np.array([...]), A=np.array([...]), YrA=np
 data.plot_rois(neuron_inds=[0, 1, 2], label=True)
 ```
 
-### Notes
+## Notes
 - Some functions within the class rely on external utilities and functions such as load_variable, detect_roi_edges, detect_roi_centroid, and flatten.
+
+---------------------------------------------------------------------------------------------------------
