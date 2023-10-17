@@ -1,1 +1,2 @@
-The API reference contains a description of the functions in NeuroPy. 
+# [Core](https://github.com/kimqi/NeuroPy/wiki/wiki)
+Insert description here
