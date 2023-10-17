@@ -1,4 +1,4 @@
-# Animal [(animal.py)](https://github.com/kimqi/NeuroPy/blob/main/neuropy/core/animal.py)
+# Animal
 Represents an experimental subject, storing attributes about the animal and associated experiment.
 
 ## Attributes
