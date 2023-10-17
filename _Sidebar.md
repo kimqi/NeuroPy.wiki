@@ -4,7 +4,7 @@
 ### [Installation](https://github.com/kimqi/NeuroPy/wiki/Installation)
 
 # [API Reference](https://github.com/kimqi/NeuroPy/wiki/API-Reference)
-### [Core](wiki/core)
+### [Core](https://github.com/kimqi/NeuroPy/wiki/core)
 - [Animal.py](https://github.com/kimqi/NeuroPy/wiki/Core#animalpy)
 - [CaNeurons](https://github.com/kimqi/NeuroPy/wiki/core#caneurons-ca_neuronspy)
 - [CaNeuronReg](https://github.com/kimqi/NeuroPy/wiki/core#caneuronreg-ca_neuronspy)
