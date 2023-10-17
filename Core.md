@@ -1,4 +1,4 @@
-# CaNeurons [(ca_neurons.py)](https://github.com/kimqi/NeuroPy/blob/main/neuropy/core/ca_neurons.py)
+# CaNeurons
 This class represents calcium imaging data, associated labels, raw traces, and other related properties. It extends from the DataWriter class, which seems to be imported from neuropy.core.datawriter.
 
 ## Attributes
@@ -55,7 +55,7 @@ data.plot_rois(neuron_inds=[0, 1, 2], label=True)
 - Some functions within the class rely on external utilities and functions such as load_variable, detect_roi_edges, detect_roi_centroid, and flatten.
 
 ---------------------------------------------------------------------------------------------------------
-# CaNeuronReg [(ca_neurons.py)](https://github.com/kimqi/NeuroPy/blob/main/neuropy/core/ca_neurons.py)
+# CaNeuronReg
 Code focusing on tracking and manipulating neurons across multiple imaging sessions.
 
 ## Attributes
@@ -163,7 +163,7 @@ pairwise_map = neuron_registry.load_pairwise_map(sesh1='session1', sesh2='sessio
 - Some details, like specific data types or exact method behaviors, are inferred from the code and may require actual implementation context to fully understand.
 
 ---------------------------------------------------------------------------------------------------------
-# PairwiseMap [(ca_neurons.py)](https://github.com/kimqi/NeuroPy/blob/main/neuropy/core/ca_neurons.py)
+# PairwiseMap
 Save pairwise neuron registration maps
 ## Attributes
 - **map** (pd.DataFrame) - DataFrame containing the pairwise mapping.
@@ -182,7 +182,7 @@ Save pairwise neuron registration maps
 - Returns: Saves the object to a numpy file.
 
 ---------------------------------------------------------------------------------------------------------
-# MultiSessionMap [(ca_neurons.py)](https://github.com/kimqi/NeuroPy/blob/main/neuropy/core/ca_neurons.py)
+# MultiSessionMap
 Class to load maps for more than one pair of sessions
 ## Attributes
 - **maps** (list) - List of PairwiseMap objects.
