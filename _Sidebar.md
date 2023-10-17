@@ -5,3 +5,4 @@
 
 # [API Reference](https://github.com/kimqi/NeuroPy/wiki/API-Reference)
 ### [Core](wiki/core)
+- [Animal.py](https://github.com/kimqi/NeuroPy/wiki/Core#animalpy)
