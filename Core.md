@@ -43,7 +43,7 @@ print(df)
 - Some methods or functionality might require additional explanation or are placeholders (like write_csv), which would need further implementation to be functional.
 
 ---------------------------------------------------------------------------------------------------------
-# CaNeurons 
+# CaNeurons [(ca_neurons.py)](https://github.com/kimqi/NeuroPy/blob/main/neuropy/core/ca_neurons.py)
 This class represents calcium imaging data, associated labels, raw traces, and other related properties. It extends from the DataWriter class, which seems to be imported from neuropy.core.datawriter.
 
 ## Attributes
